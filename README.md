@@ -1,5 +1,7 @@
 # FinTrack: Offline-first Personal Finance Tracker
 
+[![CI](https://github.com/akshat11011/fintrack/actions/workflows/ci.yml/badge.svg)](https://github.com/akshat11011/fintrack/actions/workflows/ci.yml)
+
 A full-stack expense tracker with a **React Native (Expo) mobile app**, a **React web app** and a shared **Node.js + MongoDB API**.
 The mobile app works fully **offline** (SQLite) and syncs automatically when the connection returns. Changes appear **live** on every device through WebSockets.
 
