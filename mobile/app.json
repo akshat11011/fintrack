@@ -34,6 +34,16 @@
     "scheme": "fintrack",
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "6c548519-1c6e-4365-bc66-f85301cb7e92"
+      }
     }
   }
 }
