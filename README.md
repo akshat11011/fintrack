@@ -3,7 +3,13 @@
 A full-stack expense tracker with a **React Native (Expo) mobile app**, a **React web app** and a shared **Node.js + MongoDB API**.
 The mobile app works fully **offline** (SQLite) and syncs automatically when the connection returns. Changes appear **live** on every device through WebSockets.
 
-> Screenshots / demo GIF: add them to `docs/` and link them here.
+## Live demo
+
+- **Web app:** https://fintrack-three-neon.vercel.app (sign up with any email; no verification)
+- **API:** https://fintrack-api-puxc.onrender.com/api/health
+- **Android app (APK):** coming soon
+
+> Hosted on free tiers (Vercel, Render, MongoDB Atlas). The API sleeps when idle, so the **first request can take about 30–50 seconds** to wake it up; after that it's fast.
 
 ## Features
 

@@ -56,7 +56,7 @@
 - [x] Deploy config committed: render.yaml (both repos), web/vercel.json, chat-app eas.json; prod requires MONGODB_URI
 - [x] Step 1: MongoDB Atlas cluster (db names fintrack, chatwave)
 - [x] Step 2: Render live: https://fintrack-api-puxc.onrender.com, https://chatwave-api-zm9h.onrender.com
-- [ ] Deploy web (Vercel)
+- [x] Deploy web (Vercel): https://fintrack-three-neon.vercel.app (CORS_ORIGIN set on Render)
 - [ ] Build APK with EAS pointing at deployed API (needs Expo account)
 
 ## Phase 5c — Project 2: Real-time chat app
