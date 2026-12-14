@@ -5,7 +5,7 @@
 ## Phase 1 — Setup
 - [x] Create `Oolka/Projects` and `Oolka/CV` folders
 - [x] Create this PROGRESS.md
-- [x] .gitignore + git init (first commit pending: git user.name/email not configured)
+- [x] .gitignore + git init
 
 ## Phase 2 — Backend (Node + Express + MongoDB + Socket.io, TypeScript)
 - [x] package.json, tsconfig, folder structure, .env.example
@@ -51,7 +51,7 @@
 ## Phase 5b — Make it recruiter-ready
 - [x] Backend tests (Vitest + Supertest + mongodb-memory-server): 24 passing
 - [x] Mobile tests (jest-expo + RNTL): 17 passing
-- [ ] Git commit (needs user's git user.name / user.email)
+- [x] Git commit (4 commits on main)
 - [ ] Push to GitHub (needs user's GitHub login)
 - [ ] Deploy backend (Render) + MongoDB Atlas (needs user's accounts)
 - [ ] Deploy web (Vercel)
