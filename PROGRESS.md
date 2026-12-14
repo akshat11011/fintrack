@@ -48,7 +48,7 @@
 - [x] HOW_IT_WORKS.md (interview prep explanations)
 - [x] APK build guide (EAS)
 
-## Phase 5b — Make it recruiter-ready
+## Phase 5b — Make it recruiter-ready (deploy steps deferred by user until after the CV)
 - [x] Backend tests (Vitest + Supertest + mongodb-memory-server): 24 passing
 - [x] Mobile tests (jest-expo + RNTL): 17 passing
 - [x] Git commit (4 commits on main)
