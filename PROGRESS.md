@@ -54,8 +54,8 @@
 - [x] Git commit (4 commits on main)
 - [x] Push to GitHub: https://github.com/akshat11011/fintrack
 - [x] Deploy config committed: render.yaml (both repos), web/vercel.json, chat-app eas.json; prod requires MONGODB_URI
-- [ ] Step 1: MongoDB Atlas cluster (user)
-- [ ] Step 2: Render blueprints for fintrack-api + chatwave-api (user pastes Atlas URI in Render, never in chat)
+- [x] Step 1: MongoDB Atlas cluster (db names fintrack, chatwave)
+- [x] Step 2: Render live: https://fintrack-api-puxc.onrender.com, https://chatwave-api-zm9h.onrender.com
 - [ ] Deploy web (Vercel)
 - [ ] Build APK with EAS pointing at deployed API (needs Expo account)
 
