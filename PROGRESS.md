@@ -57,7 +57,7 @@
 - [x] Step 1: MongoDB Atlas cluster (db names fintrack, chatwave)
 - [x] Step 2: Render live: https://fintrack-api-puxc.onrender.com, https://chatwave-api-zm9h.onrender.com
 - [x] Deploy web (Vercel): https://fintrack-three-neon.vercel.app (CORS_ORIGIN set on Render)
-- [ ] Build APK with EAS pointing at deployed API (needs Expo account)
+- [ ] Step 4: Build APKs with EAS (user runs `npx eas-cli@latest login` + `build -p android --profile preview` in finance-tracker/mobile and chat-app/mobile), then add links to READMEs + CV
 
 ## Phase 5c — Project 2: Real-time chat app
 Focus on skills Project 1 lacks: Reanimated, Gesture Handler, camera/gallery, infinite scroll, push notifications, tests.
