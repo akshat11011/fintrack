@@ -16,6 +16,7 @@
 }
 
 [data-theme='dark'] {
+  color-scheme: dark; /* dark scrollbars and form controls too */
   --bg: #0b1120;
   --card: #111827;
   --text: #e5e7eb;

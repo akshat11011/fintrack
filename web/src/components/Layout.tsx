@@ -7,10 +7,8 @@ import { connectSocket, disconnectSocket } from '../lib/socket';
 type Theme = 'light' | 'dark';
 
 function useTheme() {
-  const [theme, setTheme] = useState<Theme>(
-    () => (localStorage.getItem('ft-theme') as Theme) ??
-      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
-  );
+  // index.html already picked the theme before the first paint; start from that.
+  const [theme, setTheme] = useState<Theme>(() => (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'));
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     localStorage.setItem('ft-theme', theme);
