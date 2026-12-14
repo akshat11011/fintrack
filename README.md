@@ -7,7 +7,7 @@ The mobile app works fully **offline** (SQLite) and syncs automatically when the
 
 - **Web app:** https://fintrack-three-neon.vercel.app (sign up with any email; no verification)
 - **API:** https://fintrack-api-puxc.onrender.com/api/health
-- **Android app (APK):** coming soon
+- **Android app (APK):** [install page](https://expo.dev/accounts/akshat11011s-team/projects/fintrack/builds/6a02de47-14df-4838-bbc2-182c4910b952): open it on an Android phone, tap Install, and allow installing from your browser
 
 > Hosted on free tiers (Vercel, Render, MongoDB Atlas). The API sleeps when idle, so the **first request can take about 30–50 seconds** to wake it up; after that it's fast.
 
