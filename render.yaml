@@ -1,0 +1,24 @@
+# Render Blueprint: deploys the API from this repo (free plan).
+# Render → New → Blueprint → pick this repo. You'll be asked for the secret values marked sync: false.
+services:
+  - type: web
+    name: fintrack-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24"
+      - key: MONGOMS_DISABLE_POSTINSTALL # skip the test-only MongoDB download during build
+        value: "1"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI # MongoDB Atlas connection string, database name: finance-tracker
+        sync: false
+      - key: CORS_ORIGIN # the deployed web app URL, e.g. https://fintrack-xyz.vercel.app
+        sync: false
