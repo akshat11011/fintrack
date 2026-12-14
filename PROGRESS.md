@@ -52,7 +52,7 @@
 - [x] Backend tests (Vitest + Supertest + mongodb-memory-server): 24 passing
 - [x] Mobile tests (jest-expo + RNTL): 17 passing
 - [x] Git commit (4 commits on main)
-- [ ] Push to GitHub (needs user's GitHub login)
+- [x] Push to GitHub: https://github.com/akshat11011/fintrack
 - [ ] Deploy backend (Render) + MongoDB Atlas (needs user's accounts)
 - [ ] Deploy web (Vercel)
 - [ ] Build APK with EAS pointing at deployed API (needs Expo account)
